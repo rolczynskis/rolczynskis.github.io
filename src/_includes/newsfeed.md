@@ -11,7 +11,13 @@
 2/18/26 - Kevin Lee joins the group  
 3/5/26 - Sebastain Hackney joins the group  
 3/8/26 - Suhani Parekh joins the group  
+5/26/26 - Shayan Sattarvand joins the group
+6/16/26 - Kaniz Fatema joins the group
 
 ### Events
 
 12/12/25 - Congratulations to Kipper and Krishna for passing their qualifying exams!
+
+### Publications
+
+7/9/26 - Our first paper is published! https://doi.org/10.1063/5.0339622
