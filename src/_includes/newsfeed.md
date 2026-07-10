@@ -11,8 +11,8 @@
 2/18/26 - Kevin Lee joins the group  
 3/5/26 - Sebastain Hackney joins the group  
 3/8/26 - Suhani Parekh joins the group  
-5/26/26 - Shayan Sattarvand joins the group
-6/16/26 - Kaniz Fatema joins the group
+5/26/26 - Shayan Sattarvand joins the group  
+6/16/26 - Kaniz Fatema joins the group  
 
 ### Events
 
