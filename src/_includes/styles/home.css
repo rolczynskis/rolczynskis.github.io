@@ -5,6 +5,12 @@
   width: 100%;
 }
 
+.previous-pictures-link {
+  font-size: 14px;
+  padding-bottom: 1.5em;
+  text-align: right;
+}
+
 .more-news {
   border: 1px #051f41 solid;
   background-color: #fff;

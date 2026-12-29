@@ -55,6 +55,26 @@
   width: 80%;
 }
 
+.team-current-location {
+  font-size: 13px;
+  margin: 0 0 1.5em 0;
+}
+
+#previous-members {
+  margin: 3em auto 0 auto;
+  width: 80%;
+}
+
+#previous-members summary {
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.previous-members-list {
+  margin-top: 2em;
+}
+
 .team-logo {
   max-width: 20px;
   height: auto;

@@ -65,16 +65,45 @@
     "google_scholar": "https://scholar.google.com/citations?user=ChEWvYYAAAAJ"
   },
   {
-    "name": "Antonio Fuentes Solis",
-    "title": "Undergraduate Student, Chemistry (2023)",
+    "name": "Jack Lubig",
+    "title": "Graduate Student, Chemistry (2026)",
     "degrees": [
-      "BS Chemistry, University of Nevada, Reno (in progress)"
+      "BS Chemistry, University of Nevada, Reno (2026)",
+      "BS Atmospheric Science, University of Nevada, Reno (2026)",
+      "Minor in Mathematics, University of Nevada, Reno (2026)"
     ],
-    "linkedIn": "antonio-f-s-556405344",
-    "orcid": "0009-0000-1956-017X",
-    "image": "Antonio_Fuentes_Solis.png",
-    "cv": "Fuentes_Solis_CV.pdf",
-    "google_scholar": "https://scholar.google.com/citations?hl=en&user=RYENNdAAAAAJ"
+    "linkedIn": "jack-lubig-46821124b",
+    "orcid": "0009-0006-6914-6528",
+    "image": "Jack_Lubig.png",
+    "cv": "Jack_Lubig_CV.pdf",
+    "google_scholar": "https://scholar.google.com/citations?hl=en&user=_A1tHckAAAAJ&inst=12362621961113799720"
+  },
+  {
+    "name": "Md Irfanul Haque",
+    "title": "Graduate Student, Chemistry (2026)",
+    "degrees": [
+      "BS Applied Chemistry & Chemical Engineering, Gopalganj Science and Technology U. (2023)",
+      "MS Applied Chemistry & Chemical Engineering, Gopalganj Science and Technology U. (2020)"
+    ],
+    "linkedIn": "irfanulchem",
+    "orcid": "0000-0002-7101-2338",
+    "image": "Md_Irfanul_Haque.png",
+    "cv": "Md_Irfanul_Haque_CV.pdf",
+    "google_scholar": "https://scholar.google.com/citations?user=-78Ia9kAAAAJ&hl=en"
+  },
+  {
+    "name": "Kashmir Lamichhane",
+    "title": "Graduate Student, Chemical Physics (2026)",
+    "degrees": [
+      "MS Physics, Western Illinois University (2024)",
+      "MS Physics, Tribhuvan University (2016)",
+      "BS Physics, Tribhuvan University (2012)"
+    ],
+    "linkedIn": "kashmir-lamichhane-3418b6283",
+    "orcid": "0009-0001-4920-4798",
+    "image": "Kashmir_Lamichhane.png",
+    "cv": "Kashmir_Lamichhane_CV.pdf",
+    "google_scholar": "https://scholar.google.com/citations?user=YlPHRwIAAAAJ"
   },
   {
     "name": "Tri Tran",
@@ -126,18 +155,6 @@
     "google_scholar": "https://scholar.google.com/citations?hl=en&user=QEyQX88AAAAJ"
   },
   {
-    "name": "Suhani Parekh",
-    "title": "Undergraduate Student, Biotechnology (2026)",
-    "degrees": [
-      "BS Biotechnology, University of Nevada, Reno (in progress)"
-    ],
-    "linkedIn": "suhani-parekh-204464361",
-    "orcid": "0009-0007-6745-4225",
-    "image": "Suhani.png",
-    "cv": "Parekh_CV.pdf",
-    "google_scholar": "https://scholar.google.com/citations?hl=en&user=n_jLk1oAAAAJ"
-  },
-  {
     "name": "Logan Price",
     "title": "High School Student (2026)",
     "degrees": [
@@ -148,5 +165,17 @@
     "image": "Logan.png",
     "cv": "Price_CV.pdf",
     "google_scholar": "https://scholar.google.com/citations?hl=en&user=UM2hCKYAAAAJ"
+  },
+  {
+    "name": "Shayan Sattarvand",
+    "title": "High School Student (2026)",
+    "degrees": [
+      "Davidson Academy"
+    ],
+    "linkedIn": "",
+    "orcid": "0009-0002-9207-9467",
+    "image": "Shayan_Sattarvand.jpg",
+    "cv": "Sattarvand_CV.pdf",
+    "google_scholar": ""
   }
 ]

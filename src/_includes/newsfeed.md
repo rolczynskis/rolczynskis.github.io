@@ -12,8 +12,9 @@
 3/5/26 - Sebastain Hackney joins the group  
 3/8/26 - Suhani Parekh joins the group  
 5/26/26 - Shayan Sattarvand joins the group  
-6/16/26 - Kaniz Fatema joins the group  
-
+10/20/26 - Jack Lubig joins the group
+10/27/26 - Md Irfanul Haque joins the group
+11/3/26 - Kashmir Lamichhane joins the group
 ### Events
 
 12/12/25 - Congratulations to Kipper and Krishna for passing their qualifying exams!
