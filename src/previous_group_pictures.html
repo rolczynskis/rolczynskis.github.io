@@ -1,0 +1,24 @@
+---
+layout: page_template.njk
+cssFile: "styles/previousGroupPictures.css"
+---
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-RKBWCFTXFD"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-RKBWCFTXFD');
+    </script>
+</head>
+<div class="fill-page">
+  <h2>Previous group pictures</h2>
+  {% for picture in previousGroupPictures %}
+    <figure class="group-picture">
+      <img class="image" src="{{ picture.url }}" alt="Group picture from {{ picture.label }}" loading="lazy">
+      <figcaption>{{ picture.label }}</figcaption>
+    </figure>
+  {% endfor %}
+</div>
